@@ -1,0 +1,73 @@
+.carrito {
+    color: black;
+    margin-top: -30px;
+}
+
+.fondoCarrito {
+    background-color: rgba(240, 248, 255, 0.542);
+    display: grid;
+    justify-items: center;
+    width: 500px;
+}
+
+.vacio {
+    font-size: 19px;
+    font-weight: 700;
+    color: black;
+}
+
+p {
+    color: black;
+    font-weight: 600;
+    padding: -10px;
+}
+
+h4 {
+    font-size: 20px;
+    margin-bottom: -5px;
+}
+
+.planta {
+    margin-bottom: -25px;
+    margin-top: -10px;
+}
+
+.cantidad, .subtotal {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+    color: black;
+    
+}
+
+.remove {
+    font-weight: 900;
+}
+
+.total, .totalPagar {
+    margin-top: -20px;
+    
+}
+
+.totalPagar {
+    margin-bottom: -15px;
+    margin-top: -26px;
+}
+
+.total {
+    margin-bottom: -20px;
+    margin-top: 1px;
+}
+
+.pago {
+    margin-top: 25px;
+}
+
+.precioCantidad {
+    display: flex;
+    gap: 10px;
+}
+
+.subtotal {
+    margin-top: -5px;
+}

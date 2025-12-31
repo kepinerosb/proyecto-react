@@ -1,0 +1,21 @@
+h1 {
+    color: white;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #7676768c;
+}
+body {
+    justify-content: center;
+}
+
+.eslogan {
+    font-size: 19px;
+    font-weight: 900;
+    color: white;
+    margin-top: 0.5px;
+}
